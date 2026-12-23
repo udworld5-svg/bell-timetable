@@ -1,0 +1,25 @@
+{
+  "name": "bell-timetable",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Bell: a free, offline-first school timetable, homework and exam tracker for Indian students.",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:unit": "vitest run",
+    "test:e2e": "playwright test",
+    "screenshots": "node scripts/screenshots.mjs",
+    "video": "node scripts/make-video.mjs"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "fake-indexeddb": "^6.2.9",
+    "playwright": "^1.66.1",
+    "vite": "^8.4.5",
+    "vitest": "^5.1.2"
+  }
+}
